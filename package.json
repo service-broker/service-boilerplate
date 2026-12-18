@@ -20,8 +20,8 @@
   },
   "homepage": "https://github.com/ken107/service-boilerplate#readme",
   "devDependencies": {
-    "@types/node": "^22.15.29",
-    "typescript": "^5.8.3"
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "@service-broker/service-broker-client": "^2.7.2",
